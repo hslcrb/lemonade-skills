@@ -9,6 +9,12 @@ Design and implement websites, UI, brands, motion and visual content through one
 The user's references, brand, behavior and accessibility needs take priority over style presets.
 Maintained instructions and documentation are in English; output language follows the user's request. Preserved originals retain their original languages and bytes.
 
+## Examples
+
+- [Tide Press / 파도 인쇄소](examples/tide-press/index.html): an interactive Korean print specimen with three ink-and-paper combinations, inline SVG and native keyboard controls. Open the file locally in a browser; no installation, server or network connection is required.
+
+## Skill resources
+
 - [Board analysis](references/wireframe.md): eight section roles and individual inspection regions.
 - [Named-site inspiration](references/named-styles.md): Toss and Sejong Center profiles, archive-backed visual relationships and original adaptation within the customer's brand.
 - [Named-style evaluations](evals/named-style-evals.json): domain transfer, fixed brands, archive absence, combined references and code-only scope.
