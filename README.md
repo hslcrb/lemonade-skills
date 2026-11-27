@@ -9,9 +9,11 @@ Design and implement websites, UI, brands, motion and visual content through one
 The user's references, brand, behavior and accessibility needs take priority over style presets.
 Maintained instructions and documentation are in English; output language follows the user's request. Preserved originals retain their original languages and bytes.
 
-## Examples
+## Anti-patterns
 
-- [Tide Press / 파도 인쇄소](examples/tide-press/index.html): an interactive Korean print specimen with three ink-and-paper combinations, inline SVG and native keyboard controls. Open the file locally in a browser; no installation, server or network connection is required.
+These archived artifacts are examples to avoid, not templates or recommended references.
+
+- [AI slop: Tide Press / 파도 인쇄소](anti-patterns/ai-slop/tide-press/README.md)
 
 ## Skill resources
 
