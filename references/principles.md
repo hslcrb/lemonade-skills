@@ -1,6 +1,6 @@
 # lemonade shared decision principles
 
-The official name is **lemonade / 레모네이드**. Deliverables follow the actual client's brand.
+The official name is **lemonade**. Deliverables follow the actual client's brand.
 Decide in this order: user requirements → existing content, brand, and behavior → accessibility and task → observed references → style presets.
 This document does not expand the task. Small changes follow the surrounding system.
 Absolute aesthetic prohibitions, fixed numbers, and mandatory layouts or workflows in preserved originals are conditional presets for the chosen approach.

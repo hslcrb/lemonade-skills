@@ -12,7 +12,7 @@ Replacements here are procedures (draw from the library, derive from the subject
 `scripts/inspect.mjs` and `scripts/lint.mjs` detect most entries. Status: **banned** means the
 inspector fails the page; **warned** means it flags it and you need a reason.
 
-The [AI slop archive: Tide Press / 파도 인쇄소](../anti-patterns/ai-slop/tide-press/README.md) contains a negative example, not a source for design or implementation.
+The [AI slop archive: Tide Press](../anti-patterns/ai-slop/tide-press/README.md) contains a negative example, not a source for design or implementation.
 
 ## Contents
 

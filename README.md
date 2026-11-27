@@ -7,13 +7,13 @@
 
 Design and implement websites, UI, brands, motion and visual content through one entrypoint, [SKILL.md](SKILL.md). Inspect large images at sufficient scale to understand their information structure, then compose around the role and content.
 The user's references, brand, behavior and accessibility needs take priority over style presets.
-Maintained instructions and documentation are in English; output language follows the user's request. Preserved originals retain their original languages and bytes.
+Skill instructions are written in English. Deliverables follow the user's requested language, including Korean. Preserved originals retain their original language and bytes.
 
 ## Anti-patterns
 
 These archived artifacts are examples to avoid, not templates or recommended references.
 
-- [AI slop: Tide Press / 파도 인쇄소](anti-patterns/ai-slop/tide-press/README.md)
+- [AI slop: Tide Press](anti-patterns/ai-slop/tide-press/README.md)
 
 ## Skill resources
 

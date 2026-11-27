@@ -8,7 +8,7 @@ description: Use when designing, building, redesigning or reviewing websites, ap
 Study both the appearance and purpose of references, then design and implement interfaces, assets and interactions around the actual content.
 The skill's name is **lemonade**. Apply the customer's own brand to the deliverable.
 There is one entrypoint and installation name. The capabilities and preserved sources below are internal resources; they require no separate skill installation or invocation.
-These maintained instructions are in English. Use the user's requested language for communication and deliverables; preserve Korean typography and content when appropriate.
+The skill instructions are written in English. This is not a language restriction on the output. Use the user's requested language for communication and deliverables. For a Korean website, keep visible copy, navigation, control labels, and accessibility text in Korean; set the HTML document language accordingly and verify the actual Korean typography.
 
 ## Decision priorities
 
@@ -57,7 +57,7 @@ Keep dates, locations, prices, categories and states in a comparable order acros
 Prioritize the user's images. Read the overall hierarchy, then inspect regions at original-pixel scale for text, alignment, crops and controls.
 Do not draw conclusions solely from a downscaled overview. Mark unclear text, fonts, exact CSS values and motion as unverified.
 Do not mistake a reference board's outer frames, shadows or labels for elements of the actual site.
-The repository-root image `와이어프레임 실습.png` is 12992×4984. Its roles and inspection coordinates are in [wireframe.md](references/wireframe.md).
+The original wireframe practice board is 12992×4984. Its source locator, roles, and inspection coordinates are in [wireframe.md](references/wireframe.md).
 If the package lacks the original image, use the analysis record without claiming to have inspected the original again.
 
 ## 3. Choose references
