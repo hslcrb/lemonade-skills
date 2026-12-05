@@ -1,4 +1,4 @@
-# Development log — integrated history documentation (2026-12-04)
+# Development log · integrated history documentation (2026-12-04)
 
 ## Scope and reasoning
 
@@ -45,3 +45,40 @@ playwright._impl._errors.Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at 
 No browser accessibility, viewport or actual navigation PASS is claimed. The original archives, actual skill evals, fonts, ONSIL sample and historical visual assets were not rerun; full clone and clean install remain blocked/unverified. A fresh runtime with permitted local viewing is required to check responsive layout and links. The parser supports a restricted grammar, not all Markdown; nav accessibility label is currently English and visual CSS is compact. Independent translation review and generalization of the fixed seven-section test remain pending. No deployment or merge is authorized.
 
 Product draft PR: https://github.com/hslcrb/lemonade-skills/pull/1
+
+## P10 review follow-up (2026-12-05)
+
+The previous execution results and output hashes above refer to the 2026-12-04 revision only. The 63 ONSIL PASS checks in E05 are historical records dated 2026-10-14; none of those checks was rerun in this follow-up, and they are not counted as current PASS results.
+
+Reproduce from the repository root:
+```sh
+cd docs/history
+npm install --prefix . --no-save --no-package-lock typescript@5.8.3
+node build.mjs
+node test.mjs
+```
+
+The compiler is invoked via the current Node executable and the local node_modules/typescript/bin/tsc path. The standalone test entrypoint preserves the previous parser and locale-isolation checks, rebuilds the three pages, and checks U+2014 and all 21 evidence headings. The previous --test flag remains a compatibility alias. Generated dist files and local node_modules remain ignored; no unrelated repository documents are changed.
+
+Actual follow-up verification: `git ls-remote` failed with `Could not resolve host: github.com` (exit 128). The five original docs/history files were mirrored from the GitHub connector and their Git blob hashes matched main 83ab412d491a8a222df2d1171620e3f37f8454a4. Node 22.16.0 and npm 10.9.2 were used. The registry install attempt with `--fetch-retries=0 --fetch-timeout=5000` failed with `EAI_AGAIN registry.npmjs.org` (exit 1). To test the local compiler path without network, the existing environment's TypeScript 5.8.3 package was packed and installed into the isolated mirror:
+```sh
+npm pack /opt/nvm/versions/node/v22.16.0/lib/node_modules/typescript --ignore-scripts --pack-destination /tmp/p10-review --silent
+npm install --prefix . --no-save --no-package-lock --offline --ignore-scripts /tmp/p10-review/typescript-5.8.3.tgz
+node node_modules/typescript/bin/tsc --version
+```
+All three offline commands exited 0; a fresh registry install remains unverified. `node --check build.mjs` and `node --check test.mjs` exited 0. Both `node build.mjs` and `node test.mjs` ran with PATH=/usr/bin:/bin and the absolute Node executable, exited 0, and reported:
+```
+Built 7 evidence sections × 3 languages with Version 5.8.3
+Parser negative cases and locale isolation passed
+Built 7 evidence sections × 3 languages with Version 5.8.3
+U+2014: 0 across 6 sources and 5 generated files; 21 section headings verified
+```
+
+Regenerated output SHA-256 (2026-12-05):
+- en.html 01d9564ef38f456b21725da12fc2429c150b38b610310eb7e242bb9f292cec4a
+- history.generated.js 3a82bfca4a0a3322322a623275f6dd525964236a705005a8ccbb12d590df81f2
+- history.generated.tsx e6520b173ef74b44cf754fe6c8344903fca0a35ee56d73a1e34ca3ace86556a9
+- ja.html 77ac6eec97daf56ef2109d342417e148861a352b1403b42dd0cdb9923c4021c6
+- ko.html 4dcb4223beed980c766e1b4a4f4e6de9d2306502481641a32ebc8203f4c271fc
+
+No browser or skill evaluation was rerun, and no deployment or merge is authorized.
