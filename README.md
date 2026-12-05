@@ -49,3 +49,7 @@ Report what remains unverified when originals, a browser or network access are u
 Distinguish the historical claim of 247 studied sites from the 181 bundled records. The 12 GDWEB reviews are separate observations;
 they do not establish live mobile behavior, usability or conversion. Source lookup and preservation verification work from this folder alone.
 With the full repository, installation and the ONSIL sample are documented in its root `README.md`. A standalone skill copy may not include the repository's examples or installers.
+
+## Development history
+
+See [the integrated Korean / English / Japanese development history and local build](docs/history/README.md). The investigation and its verification limits are recorded in [the development log](docs/history/DEVLOG.md).
