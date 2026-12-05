@@ -1,4 +1,4 @@
-# lemonade — Integrated development history
+# lemonade · Integrated development history
 
 ## E01
 Source: https://github.com/hslcrb/lemonade-skills/commit/f21981468153eb3e5346171634aca0a15406587a

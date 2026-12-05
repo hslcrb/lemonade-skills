@@ -2,3 +2,4 @@ dist/
 dist.tmp/
 dist-test/
 dist-test.tmp/
+node_modules/
